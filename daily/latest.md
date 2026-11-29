@@ -1,4 +1,4 @@
-# AI Code 每日快报 2026-11-28
+# AI Code 每日快报 2026-11-29
 
 说明：每条包含新闻标题、链接和中文解读。
 
@@ -52,17 +52,17 @@
 
 ## Hacker News 最新讨论
 
-### 1. Women report bleeding and miscarriages after teargas by French police
-- 链接：https://www.theguardian.com/global-development/2026/nov/27/thousands-of-girls-and-women-report-bleeding-and-miscarriages-after-french-police-use-of-teargas
-- 今天新变化：Hacker News 最新讨论发布了「Women report bleeding and miscarriages after teargas by French police」。
-- 对我有啥用：属于版本能力更新，可作为近期技术选型和升级参考。
-- 要不要试：要（关注是否有可直接用到的能力）
-
-### 2. Proof Automation in a Language
-- 链接：https://www.imperialviolet.org/2026/11/15/proofauto2.html
-- 今天新变化：Hacker News 最新讨论发布了「Proof Automation in a Language」。
+### 1. Show HN: Built a Chess Coach
+- 链接：https://chessrx.live/
+- 今天新变化：Hacker News 最新讨论发布了「Show HN: Built a Chess Coach」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
+
+### 2. UltraMath – Pure-JS/WebGL2 graphing calculator with 8D Clifford algebra
+- 链接：https://news.ycombinator.com/item?id=50686036
+- 今天新变化：Hacker News 最新讨论发布了「UltraMath – Pure-JS/WebGL2 graphing calculator with 8D Clifford algebra」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
 ## LocalLLaMA 最新讨论
 - 暂无可用条目（https://www.reddit.com/r/LocalLLaMA/new/.rss）
@@ -81,4 +81,4 @@
 - 对我有啥用：偏研究和趋势信息，对日常交付影响较小，但有助于判断中长期方向。
 - 要不要试：看情况（适合周末集中阅读）
 
-> generated_at_utc: 2026-11-28T08:48:29.355796Z
+> generated_at_utc: 2026-11-29T08:34:36.076922Z
