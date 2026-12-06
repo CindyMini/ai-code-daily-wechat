@@ -1,20 +1,20 @@
-# AI Code 每日快报 2026-12-05
+# AI Code 每日快报 2026-12-06
 
 说明：每条包含新闻标题、链接和中文解读。
 
 ## OpenAI 官方动态
 
-### 1. Expanding AI access for California’s public servants
+### 1. Joint statement from OpenAI and Anthropic on recent advances in cryptography
+- 链接：https://openai.com/index/joint-statement-recent-advances-cryptography
+- 今天新变化：OpenAI 官方动态发布了「Joint statement from OpenAI and Anthropic on recent advances in cryptography」。
+- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
+- 要不要试：看情况（按项目相关性决定）
+
+### 2. Expanding AI access for California’s public servants
 - 链接：https://openai.com/index/expanding-ai-access-california-government
 - 今天新变化：OpenAI 官方动态发布了「Expanding AI access for California’s public servants」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
-
-### 2. Sierra completes 3 months of work in 2 days with Codex
-- 链接：https://openai.com/business/customer-stories/sierra-internal-ai-codex
-- 今天新变化：OpenAI 官方动态发布了「Sierra completes 3 months of work in 2 days with Codex」。
-- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
-- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
 ## OpenAI API 更新日志
 - 暂无可用条目（https://developers.openai.com/changelog/rss.xml）
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. Ask HN: How are human creators distinguishing their work now in a sea of AI slop
-- 链接：https://news.ycombinator.com/item?id=50771536
-- 今天新变化：Hacker News 最新讨论发布了「Ask HN: How are human creators distinguishing their work now in a sea of AI slop」。
+### 1. A €7.98 LED strip from Action now follows my kids' screens
+- 链接：https://blog.hagebols.com/posts/action-led-strip-follows-the-screen/
+- 今天新变化：Hacker News 最新讨论发布了「A €7.98 LED strip from Action now follows my kids' screens」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. Lemma: A an ML library faster than torch and Jax
-- 链接：https://github.com/Fortuna-laboratories/lemma/
-- 今天新变化：Hacker News 最新讨论发布了「Lemma: A an ML library faster than torch and Jax」。
+### 2. Wall Street prepares to pull an all-nighter on stock trading
+- 链接：https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f
+- 今天新变化：Hacker News 最新讨论发布了「Wall Street prepares to pull an all-nighter on stock trading」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -81,4 +81,4 @@
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-> generated_at_utc: 2026-12-05T08:55:35.743809Z
+> generated_at_utc: 2026-12-06T08:41:40.669351Z
