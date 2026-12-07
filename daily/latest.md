@@ -1,4 +1,4 @@
-# AI Code 每日快报 2026-12-06
+# AI Code 每日快报 2026-12-07
 
 说明：每条包含新闻标题、链接和中文解读。
 
@@ -38,29 +38,29 @@
 
 ## Cursor 更新日志
 
-### 1. Voice Chat with Agents
+### 1. Multiplayer Agents Everywhere you Work
+- 链接：https://cursor.com/changelog/multiplayer-slack
+- 今天新变化：Cursor 更新日志发布了「Multiplayer Agents Everywhere you Work」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
+
+### 2. Voice Chat with Agents
 - 链接：https://cursor.com/changelog/voice-chat
 - 今天新变化：Cursor 更新日志发布了「Voice Chat with Agents」。
 - 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
 - 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-### 2. Build Live Apps in Cursor
-- 链接：https://cursor.com/changelog/build-live-apps
-- 今天新变化：Cursor 更新日志发布了「Build Live Apps in Cursor」。
-- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
-- 要不要试：要（先小范围试用，再决定是否纳入日常）
-
 ## Hacker News 最新讨论
 
-### 1. A €7.98 LED strip from Action now follows my kids' screens
-- 链接：https://blog.hagebols.com/posts/action-led-strip-follows-the-screen/
-- 今天新变化：Hacker News 最新讨论发布了「A €7.98 LED strip from Action now follows my kids' screens」。
+### 1. PiEEG XR: What a £499 Electrode Face Cushion for Quest 3 Can and Cannot
+- 链接：https://vr.org/articles/pieeg-xr-quest-3-electrode-face-cushion-kickstarter-2026
+- 今天新变化：Hacker News 最新讨论发布了「PiEEG XR: What a £499 Electrode Face Cushion for Quest 3 Can and Cannot」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. Wall Street prepares to pull an all-nighter on stock trading
-- 链接：https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f
-- 今天新变化：Hacker News 最新讨论发布了「Wall Street prepares to pull an all-nighter on stock trading」。
+### 2. Incabin Automotive Cameras: From CMOS Pixel Physics to Linux V4L2 Drivers[video]
+- 链接：https://www.youtube.com/watch?v=BR-obBA_vng
+- 今天新变化：Hacker News 最新讨论发布了「Incabin Automotive Cameras: From CMOS Pixel Physics to Linux V4L2 Drivers[video]」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -81,4 +81,4 @@
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-> generated_at_utc: 2026-12-06T08:41:40.669351Z
+> generated_at_utc: 2026-12-07T09:41:17.565478Z
