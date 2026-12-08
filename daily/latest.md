@@ -1,4 +1,4 @@
-# AI Code 每日快报 2026-12-07
+# AI Code 每日快报 2026-12-08
 
 说明：每条包含新闻标题、链接和中文解读。
 
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. PiEEG XR: What a £499 Electrode Face Cushion for Quest 3 Can and Cannot
-- 链接：https://vr.org/articles/pieeg-xr-quest-3-electrode-face-cushion-kickstarter-2026
-- 今天新变化：Hacker News 最新讨论发布了「PiEEG XR: What a £499 Electrode Face Cushion for Quest 3 Can and Cannot」。
+### 1. Age Restrictions for AI
+- 链接：https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html
+- 今天新变化：Hacker News 最新讨论发布了「Age Restrictions for AI」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. Incabin Automotive Cameras: From CMOS Pixel Physics to Linux V4L2 Drivers[video]
-- 链接：https://www.youtube.com/watch?v=BR-obBA_vng
-- 今天新变化：Hacker News 最新讨论发布了「Incabin Automotive Cameras: From CMOS Pixel Physics to Linux V4L2 Drivers[video]」。
+### 2. HashiCorp GitHub breach exposes keys used to publish software
+- 链接：https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+- 今天新变化：Hacker News 最新讨论发布了「HashiCorp GitHub breach exposes keys used to publish software」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -69,16 +69,16 @@
 
 ## Hugging Face 博客
 
-### 1. Ash: a leading Physical AI model built for the edge
-- 链接：https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model
-- 今天新变化：Hugging Face 博客发布了「Ash: a leading Physical AI model built for the edge」。
+### 1. Post-quantum SSH on the Hub
+- 链接：https://huggingface.co/blog/ssh-post-quantum
+- 今天新变化：Hugging Face 博客发布了「Post-quantum SSH on the Hub」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-### 2. Welcome Qwen 4: Cutting-edge intelligence on-device
-- 链接：https://huggingface.co/blog/qwen4
-- 今天新变化：Hugging Face 博客发布了「Welcome Qwen 4: Cutting-edge intelligence on-device」。
+### 2. Harness Adapters for All, Now!
+- 链接：https://huggingface.co/blog/harness-adapters-for-all
+- 今天新变化：Hugging Face 博客发布了「Harness Adapters for All, Now!」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-> generated_at_utc: 2026-12-07T09:41:17.565478Z
+> generated_at_utc: 2026-12-08T11:46:58.442315Z
