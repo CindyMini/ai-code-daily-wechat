@@ -1,20 +1,20 @@
-# AI Code 每日快报 2026-12-08
+# AI Code 每日快报 2026-12-09
 
 说明：每条包含新闻标题、链接和中文解读。
 
 ## OpenAI 官方动态
 
-### 1. Joint statement from OpenAI and Anthropic on recent advances in cryptography
-- 链接：https://openai.com/index/joint-statement-recent-advances-cryptography
-- 今天新变化：OpenAI 官方动态发布了「Joint statement from OpenAI and Anthropic on recent advances in cryptography」。
+### 1. Scaling a coordinated response to critical vulnerabilities
+- 链接：https://openai.com/index/vulnerability-response-with-ai
+- 今天新变化：OpenAI 官方动态发布了「Scaling a coordinated response to critical vulnerabilities」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-### 2. Expanding AI access for California’s public servants
-- 链接：https://openai.com/index/expanding-ai-access-california-government
-- 今天新变化：OpenAI 官方动态发布了「Expanding AI access for California’s public servants」。
-- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
-- 要不要试：看情况（按项目相关性决定）
+### 2. Perplexity builds and secures AI search with Codex and Daybreak
+- 链接：https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+- 今天新变化：OpenAI 官方动态发布了「Perplexity builds and secures AI search with Codex and Daybreak」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
 ## OpenAI API 更新日志
 - 暂无可用条目（https://developers.openai.com/changelog/rss.xml）
@@ -24,17 +24,17 @@
 
 ## GitHub Copilot 更新日志
 
-### 1. Billing contact email verification is now available
-- 链接：https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/
-- 今天新变化：GitHub Copilot 更新日志发布了「Billing contact email verification is now available」。
+### 1. Dependabot self-hosted runners will require Docker 23+
+- 链接：https://blog.github.com/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/
+- 今天新变化：GitHub Copilot 更新日志发布了「Dependabot self-hosted runners will require Docker 23+」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-### 2. New GitHub Apps and OAuth apps require expiring user tokens
-- 链接：https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/
-- 今天新变化：GitHub Copilot 更新日志发布了「New GitHub Apps and OAuth apps require expiring user tokens」。
-- 对我有啥用：属于版本能力更新，可作为近期技术选型和升级参考。
-- 要不要试：要（关注是否有可直接用到的能力）
+### 2. Dependabot alerts now pause on inactive repositories
+- 链接：https://blog.github.com/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/
+- 今天新变化：GitHub Copilot 更新日志发布了「Dependabot alerts now pause on inactive repositories」。
+- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
+- 要不要试：看情况（按项目相关性决定）
 
 ## Cursor 更新日志
 
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. Age Restrictions for AI
-- 链接：https://www.rand.org/pubs/commentary/2026/12/when-ai-does-the-homework-students-lose-the-skills.html
-- 今天新变化：Hacker News 最新讨论发布了「Age Restrictions for AI」。
+### 1. Show HN: Show HN: Lumbni a Free Grok Bot Alternative for My Mom
+- 链接：https://lumbni.tech/
+- 今天新变化：Hacker News 最新讨论发布了「Show HN: Show HN: Lumbni a Free Grok Bot Alternative for My Mom」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. HashiCorp GitHub breach exposes keys used to publish software
-- 链接：https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
-- 今天新变化：Hacker News 最新讨论发布了「HashiCorp GitHub breach exposes keys used to publish software」。
+### 2. Gotedo Impress Introduces Real-Time Inbox, Projector Designer, Verse Combiner...
+- 链接：https://news.ycombinator.com/item?id=50821736
+- 今天新变化：Hacker News 最新讨论发布了「Gotedo Impress Introduces Real-Time Inbox, Projector Designer, Verse Combiner...」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -69,16 +69,16 @@
 
 ## Hugging Face 博客
 
-### 1. Post-quantum SSH on the Hub
+### 1. SPECTER3: Embeddings for scientific search and patent retrieval
+- 链接：https://huggingface.co/blog/allenai/specter3
+- 今天新变化：Hugging Face 博客发布了「SPECTER3: Embeddings for scientific search and patent retrieval」。
+- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
+- 要不要试：看情况（按项目相关性决定）
+
+### 2. Post-quantum SSH on the Hub
 - 链接：https://huggingface.co/blog/ssh-post-quantum
 - 今天新变化：Hugging Face 博客发布了「Post-quantum SSH on the Hub」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-### 2. Harness Adapters for All, Now!
-- 链接：https://huggingface.co/blog/harness-adapters-for-all
-- 今天新变化：Hugging Face 博客发布了「Harness Adapters for All, Now!」。
-- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
-- 要不要试：看情况（按项目相关性决定）
-
-> generated_at_utc: 2026-12-08T11:46:58.442315Z
+> generated_at_utc: 2026-12-09T12:34:46.406671Z
