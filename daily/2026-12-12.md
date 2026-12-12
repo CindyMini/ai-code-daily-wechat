@@ -4,15 +4,15 @@
 
 ## OpenAI 官方动态
 
-### 1. Investing in San Francisco
-- 链接：https://openai.com/index/investing-in-san-francisco-housing
-- 今天新变化：OpenAI 官方动态发布了「Investing in San Francisco」。
+### 1. Introducing GPT‑6.3 Astra
+- 链接：https://openai.com/index/introducing-gpt-6-3-astra
+- 今天新变化：OpenAI 官方动态发布了「Introducing GPT‑6.3 Astra」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-### 2. Honoring human rights defenders
-- 链接：https://openai.com/index/honoring-human-rights-defenders
-- 今天新变化：OpenAI 官方动态发布了「Honoring human rights defenders」。
+### 2. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs
+- 链接：https://openai.com/business/customer-stories/mozilla-firefox-security
+- 今天新变化：OpenAI 官方动态发布了「How Mozilla used GPT-6 Cyber to find 146 Firefox bugs」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
@@ -24,15 +24,15 @@
 
 ## GitHub Copilot 更新日志
 
-### 1. Issue statuses and repository boards preview improvements
-- 链接：https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/
-- 今天新变化：GitHub Copilot 更新日志发布了「Issue statuses and repository boards preview improvements」。
-- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
-- 要不要试：看情况（按项目相关性决定）
+### 1. GPT-6.3 Astra in GitHub Copilot
+- 链接：https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/
+- 今天新变化：GitHub Copilot 更新日志发布了「GPT-6.3 Astra in GitHub Copilot」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-### 2. Programmatic tool calling in GitHub Copilot
-- 链接：https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/
-- 今天新变化：GitHub Copilot 更新日志发布了「Programmatic tool calling in GitHub Copilot」。
+### 2. Improvements to GitHub Copilot usage reporting
+- 链接：https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/
+- 今天新变化：GitHub Copilot 更新日志发布了「Improvements to GitHub Copilot usage reporting」。
 - 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
 - 要不要试：要（先小范围试用，再决定是否纳入日常）
 
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. Open-sourcing Infire: Lessons from building an inference engine in Rust
-- 链接：https://blog.cloudflare.com/open-sourcing-infire/
-- 今天新变化：Hacker News 最新讨论发布了「Open-sourcing Infire: Lessons from building an inference engine in Rust」。
+### 1. 100 Years of Quantum Physics: Rise of the Matrix (1925) (2025)
+- 链接：https://galileo-unbound.blog/2025/12/03/100-years-of-quantum-physics-rise-of-the-matrix-1925/
+- 今天新变化：Hacker News 最新讨论发布了「100 Years of Quantum Physics: Rise of the Matrix (1925) (2025)」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. Security clearances and the trouble with nationalizing AI
-- 链接：https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/
-- 今天新变化：Hacker News 最新讨论发布了「Security clearances and the trouble with nationalizing AI」。
+### 2. Show HN: Deterministic BaZi astronomical engine and relationship manual
+- 链接：https://fatepartner.com/en/tools/true-solar-time
+- 今天新变化：Hacker News 最新讨论发布了「Show HN: Deterministic BaZi astronomical engine and relationship manual」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -81,4 +81,4 @@
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-> generated_at_utc: 2026-12-11T16:15:59.328989Z
+> generated_at_utc: 2026-12-12T15:30:35.973068Z
