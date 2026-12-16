@@ -4,9 +4,9 @@
 
 ## OpenAI 官方动态
 
-### 1. The judgement bubble
-- 链接：https://openai.com/index/the-judgement-bubble
-- 今天新变化：OpenAI 官方动态发布了「The judgement bubble」。
+### 1. How Deutsche Telekom turns conversation into connection
+- 链接：https://openai.com/business/customer-stories/deutsche-telekom-iaw
+- 今天新变化：OpenAI 官方动态发布了「How Deutsche Telekom turns conversation into connection」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
@@ -24,15 +24,15 @@
 
 ## GitHub Copilot 更新日志
 
-### 1. GitHub Copilot now supports computer use in cloud sessions
-- 链接：https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/
-- 今天新变化：GitHub Copilot 更新日志发布了「GitHub Copilot now supports computer use in cloud sessions」。
-- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
-- 要不要试：要（先小范围试用，再决定是否纳入日常）
+### 1. Weekly scheduled AI scans for repositories
+- 链接：https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/
+- 今天新变化：GitHub Copilot 更新日志发布了「Weekly scheduled AI scans for repositories」。
+- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
+- 要不要试：看情况（按项目相关性决定）
 
-### 2. Pull request artifacts are now in public preview
-- 链接：https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/
-- 今天新变化：GitHub Copilot 更新日志发布了「Pull request artifacts are now in public preview」。
+### 2. Secret scanning adds detectors for Datadog and Siemens
+- 链接：https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/
+- 今天新变化：GitHub Copilot 更新日志发布了「Secret scanning adds detectors for Datadog and Siemens」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. Notes on Good Leadership from My Dorm Room in University [video]
-- 链接：https://www.youtube.com/watch?v=zQYRcfBT_jg
-- 今天新变化：Hacker News 最新讨论发布了「Notes on Good Leadership from My Dorm Room in University [video]」。
+### 1. Is the whole internet an ad? I asked the people selling it
+- 链接：https://dr0.dev/blog/cold-email/
+- 今天新变化：Hacker News 最新讨论发布了「Is the whole internet an ad? I asked the people selling it」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. Upcoming changes to default text format in Qt
-- 链接：https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt
-- 今天新变化：Hacker News 最新讨论发布了「Upcoming changes to default text format in Qt」。
+### 2. DNSSEC is a cryptographic security extension to the DNS protocol
+- 链接：https://www.sidn.nl/en/modern-internet-standards/dnssec
+- 今天新变化：Hacker News 最新讨论发布了「DNSSEC is a cryptographic security extension to the DNS protocol」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -81,4 +81,4 @@
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-> generated_at_utc: 2026-12-15T20:09:15.339462Z
+> generated_at_utc: 2026-12-16T12:12:16.246363Z
