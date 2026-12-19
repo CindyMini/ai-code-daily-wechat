@@ -1,18 +1,18 @@
-# AI Code 每日快报 2026-12-18
+# AI Code 每日快报 2026-12-19
 
 说明：每条包含新闻标题、链接和中文解读。
 
 ## OpenAI 官方动态
 
-### 1. Global post-election report
-- 链接：https://openai.com/index/global-post-election-report
-- 今天新变化：OpenAI 官方动态发布了「Global post-election report」。
-- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
-- 要不要试：看情况（按项目相关性决定）
+### 1. Staying in the loop: Measuring human oversight of agent-mediated AI research
+- 链接：https://openai.com/index/human-oversight-of-ai-research
+- 今天新变化：OpenAI 官方动态发布了「Staying in the loop: Measuring human oversight of agent-mediated AI research」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-### 2. PerfectTed is making AI everyone’s advantage
-- 链接：https://openai.com/business/customer-stories/perfectted
-- 今天新变化：OpenAI 官方动态发布了「PerfectTed is making AI everyone’s advantage」。
+### 2. How we built Intelligent UI in ChatGPT
+- 链接：https://openai.com/index/how-we-built-intelligent-ui
+- 今天新变化：OpenAI 官方动态发布了「How we built Intelligent UI in ChatGPT」。
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
@@ -24,17 +24,17 @@
 
 ## GitHub Copilot 更新日志
 
-### 1. Corrected VS Code agent counts in Copilot usage metrics
-- 链接：https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/
-- 今天新变化：GitHub Copilot 更新日志发布了「Corrected VS Code agent counts in Copilot usage metrics」。
-- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
-- 要不要试：要（先小范围试用，再决定是否纳入日常）
+### 1. GitHub Copilot models deprecated on December 18, 2026
+- 链接：https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/
+- 今天新变化：GitHub Copilot 更新日志发布了「GitHub Copilot models deprecated on December 18, 2026」。
+- 对我有啥用：可能影响现有功能或接口，建议尽快做兼容性检查和迁移评估。
+- 要不要试：要（优先排查是否影响你当前流程）
 
-### 2. GitHub Copilot app versions now available in the usage metrics API
-- 链接：https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/
-- 今天新变化：GitHub Copilot 更新日志发布了「GitHub Copilot app versions now available in the usage metrics API」。
-- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
-- 要不要试：要（先小范围试用，再决定是否纳入日常）
+### 2. GitHub Apps now trust Actions workflows as credentials
+- 链接：https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/
+- 今天新变化：GitHub Copilot 更新日志发布了「GitHub Apps now trust Actions workflows as credentials」。
+- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
+- 要不要试：看情况（按项目相关性决定）
 
 ## Cursor 更新日志
 
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. Can the Web Beat Wall Street? Introducing the HTML Stock Market Portfolio
-- 链接：https://alvaromontoro.com/blog/68119/html-stock-market-portfolio
-- 今天新变化：Hacker News 最新讨论发布了「Can the Web Beat Wall Street? Introducing the HTML Stock Market Portfolio」。
-- 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
-- 要不要试：看情况（先看热度和复现反馈）
+### 1. Graffiti any barcode (for others to find)
+- 链接：https://doodlebars.com
+- 今天新变化：Hacker News 最新讨论发布了「Graffiti any barcode (for others to find)」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-### 2. Kerbwise: Website Audit and SEO Checker
-- 链接：https://chromewebstore.google.com/detail/kerbwise-website-audit-se/apgmkkhnppbkphghnohhmjcjdhdmkknb
-- 今天新变化：Hacker News 最新讨论发布了「Kerbwise: Website Audit and SEO Checker」。
+### 2. Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models
+- 链接：https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/
+- 今天新变化：Hacker News 最新讨论发布了「Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -75,10 +75,10 @@
 - 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
 - 要不要试：看情况（按项目相关性决定）
 
-### 2. Adding segmentation and text-free pointing to vLLM for Molmo 3
-- 链接：https://huggingface.co/blog/allenai/molmo3-vllm
-- 今天新变化：Hugging Face 博客发布了「Adding segmentation and text-free pointing to vLLM for Molmo 3」。
-- 对我有啥用：这是一般行业动态，建议按和你项目的相关性决定跟进深度。
-- 要不要试：看情况（按项目相关性决定）
+### 2. The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
+- 链接：https://huggingface.co/blog/qwen4-harness-adapters
+- 今天新变化：Hugging Face 博客发布了「The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-> generated_at_utc: 2026-12-18T06:25:41.118923Z
+> generated_at_utc: 2026-12-19T06:02:30.006818Z
