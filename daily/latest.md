@@ -1,4 +1,4 @@
-# AI Code 每日快报 2026-12-19
+# AI Code 每日快报 2026-12-20
 
 说明：每条包含新闻标题、链接和中文解读。
 
@@ -52,15 +52,15 @@
 
 ## Hacker News 最新讨论
 
-### 1. Graffiti any barcode (for others to find)
-- 链接：https://doodlebars.com
-- 今天新变化：Hacker News 最新讨论发布了「Graffiti any barcode (for others to find)」。
-- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
-- 要不要试：要（先小范围试用，再决定是否纳入日常）
+### 1. Git prepares for its 3.0 release
+- 链接：https://lwn.net/SubscriberLink/1113183/274435b7696666a2/
+- 今天新变化：Hacker News 最新讨论发布了「Git prepares for its 3.0 release」。
+- 对我有啥用：属于版本能力更新，可作为近期技术选型和升级参考。
+- 要不要试：要（关注是否有可直接用到的能力）
 
-### 2. Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models
-- 链接：https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/
-- 今天新变化：Hacker News 最新讨论发布了「Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models」。
+### 2. The Year Mathematics Changed Forever [video]
+- 链接：https://www.youtube.com/watch?v=PFJg8_-cTds
+- 今天新变化：Hacker News 最新讨论发布了「The Year Mathematics Changed Forever [video]」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
@@ -81,4 +81,4 @@
 - 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
 - 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-> generated_at_utc: 2026-12-19T06:02:30.006818Z
+> generated_at_utc: 2026-12-20T06:01:33.029318Z
