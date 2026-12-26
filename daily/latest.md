@@ -1,4 +1,4 @@
-# AI Code 每日快报 2026-12-25
+# AI Code 每日快报 2026-12-26
 
 说明：每条包含新闻标题、链接和中文解读。
 
@@ -52,17 +52,17 @@
 
 ## Hacker News 最新讨论
 
-### 1. Show HN: Ytimesy – open-source Devin. Use your existing subscription
-- 链接：https://github.com/y-times-y/ytimesy
-- 今天新变化：Hacker News 最新讨论发布了「Show HN: Ytimesy – open-source Devin. Use your existing subscription」。
+### 1. SonicBoom-v0.2.0, Vulkan and compacted SBoM
+- 链接：https://hardenedvault.com/articles/sonicboom-v0-2-0
+- 今天新变化：Hacker News 最新讨论发布了「SonicBoom-v0.2.0, Vulkan and compacted SBoM」。
 - 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
 - 要不要试：看情况（先看热度和复现反馈）
 
-### 2. Watch the Watch
-- 链接：https://garymarcus.substack.com/p/watch-the-watch
-- 今天新变化：Hacker News 最新讨论发布了「Watch the Watch」。
-- 对我有啥用：这是社区热度信号，能帮助你快速判断哪些新工具值得关注。
-- 要不要试：看情况（先看热度和复现反馈）
+### 2. What do you send clients in a month where nothing broke?
+- 链接：https://claude.ai/artifact/L5xJkDYVTVsMFQ1nPqpRo4
+- 今天新变化：Hacker News 最新讨论发布了「What do you send clients in a month where nothing broke?」。
+- 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
+- 要不要试：要（先小范围试用，再决定是否纳入日常）
 
 ## LocalLLaMA 最新讨论
 - 暂无可用条目（https://www.reddit.com/r/LocalLLaMA/new/.rss）
@@ -81,4 +81,4 @@
 - 对我有啥用：和 AI 编码效率直接相关，适合在当前项目小任务先试用。
 - 要不要试：要（先小范围试用，再决定是否纳入日常）
 
-> generated_at_utc: 2026-12-25T07:33:43.773774Z
+> generated_at_utc: 2026-12-26T07:07:22.540589Z
